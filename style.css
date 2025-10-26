@@ -1,0 +1,154 @@
+body {
+  font-family: "Noto Sans JP", sans-serif;
+}
+h1 {
+  font-weight: 600px;
+  font-size: 34px;
+  border: 1px solid #000;
+  padding: 1px 22px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 18px;
+}
+header nav li {
+  list-style: none;
+}
+header nav a {
+  text-decoration: none;
+  color: #000;
+  font-size: 34px;
+}
+
+.nav-title {
+  font-size: 34px;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+.name {
+  font-size: 24px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  max-width: 980px;
+}
+
+/* トップ写真 */
+.top img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* About */
+.about-section {
+  text-align: center;
+}
+.about-container {
+  display: inline-block;
+  text-align: left;
+}
+
+#about {
+  padding: 60px 20px;
+}
+#about h2 {
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.profile-list {
+  list-style-type: "・";
+  padding-left: 0;
+}
+.profile-list li {
+  margin-bottom: 4px;
+}
+
+.about-text h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* Works */
+.works-section {
+  text-align: center;
+}
+.works-container {
+  display: inline-block;
+  text-align: left;
+}
+
+#works {
+  padding: 60px 20px;
+}
+#works h2 {
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+.works-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.work-item {
+  width: 300px;
+}
+
+.work-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.work-item p {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 18px;
+  color: #000000;
+}
